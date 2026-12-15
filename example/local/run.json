@@ -1,0 +1,16 @@
+{
+  "remote": false,
+  "docker_image": "clownfish:local-example",
+  "container_prefix": "clownfish-example-",
+  "config_gen_param": [
+    "-N", "4",
+    "-F", "1",
+    "-consensus", "clownfish",
+    "-node.timeout", "2500",
+    "-net.useBridge",
+    "-worker.arrivalRate", "20",
+    "-worker.proposeSize", "10",
+    "-worker.targetNum", "40"
+  ],
+  "run_param": ["-wait", "5"]
+}

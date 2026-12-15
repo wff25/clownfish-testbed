@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package rpc;
+
+option go_package = ".;rpc";
+
+service Service {
+  rpc Serve(Msg) returns (Reply);
+}
+
+message Msg {
+  string from = 1;
+  int64 type = 2;
+  bytes payload = 3;
+  bool needReply = 4;
+}
+
+message Reply {
+  bytes payload = 1;
+}
